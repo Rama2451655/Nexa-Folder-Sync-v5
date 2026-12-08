@@ -1,0 +1,17 @@
+<resources>
+    <color name="brand">#06B6D4</color>
+    <color name="brand_dark">#080C14</color>
+    <color name="brand_mid">#111827</color>
+    <color name="brand_accent">#06B6D4</color>
+    <color name="ic_bg">#050811</color>
+
+    <color name="page_bg">#080C14</color>
+    <color name="card_bg">#111827</color>
+    <color name="card_stroke">#1E293B</color>
+    <color name="sel_bg">#162338</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="folder_gold">#CBD5E1</color>
+    <color name="success">#10B981</color>
+    <color name="header_text_dim">#94A3B8</color>
+</resources>

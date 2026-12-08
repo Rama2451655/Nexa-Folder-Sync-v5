@@ -1,0 +1,29 @@
+<resources>
+    <!-- One dark "Obsidian" theme everywhere (no day/night split: cards and text were mismatched before). -->
+    <style name="Theme.FolderSync" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorPrimaryVariant">@color/brand_dark</item>
+        <item name="colorOnPrimary">#06141F</item>
+        <item name="colorSecondary">@color/brand_accent</item>
+        <item name="colorOnSecondary">#06141F</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/page_bg</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:windowBackground">@color/page_bg</item>
+        <item name="android:statusBarColor">@color/page_bg</item>
+        <item name="android:navigationBarColor">@color/page_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowAnimationStyle">@style/Nexa.WindowAnimation</item>
+    </style>
+
+    <!-- Short fade + slide between screens (replaces the abrupt default / slide-from-left). -->
+    <style name="Nexa.WindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/nexa_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/nexa_exit_back</item>
+        <item name="android:activityCloseEnterAnimation">@anim/nexa_enter_back</item>
+        <item name="android:activityCloseExitAnimation">@anim/nexa_exit</item>
+    </style>
+</resources>

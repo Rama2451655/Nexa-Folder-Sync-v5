@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path
+        android:fillColor="#1A06B6D4"
+        android:pathData="M32,32m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <path
+        android:strokeWidth="2.8"
+        android:pathData="M20,45 L45,45 C50.5,45 55,40.5 55,35 C55,29.9 51.1,25.7 46.1,25.1 C44.5,18.2 38.3,13 31,13 C22.7,13 16,19.7 16,28 C16,28.4 16,28.8 16.1,29.2 C12.1,30.4 9,34.1 9,38.5 C9,42.1 11.9,45 15.5,45 Z">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="12"
+                android:startY="14"
+                android:endX="52"
+                android:endY="45"
+                android:type="linear">
+                <item android:color="#22D3EE" android:offset="0.0" />
+                <item android:color="#FBBF24" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Sync arrows inside cloud -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M25,31 A7,7 0 0,1 37,27 L39,25 L39,31 L33,31 L35,29 A4.5,4.5 0 0,0 27.5,31 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M39,33 A7,7 0 0,1 27,37 L25,39 L25,33 L31,33 L29,35 A4.5,4.5 0 0,0 36.5,33 Z" />
+</vector>
